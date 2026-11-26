@@ -321,3 +321,27 @@
 # account.check_balance()
 # account.withdraw(1010,5000)
 # account.check_balance()
+
+
+
+# abstraction
+
+from abc import ABC,abstractmethod
+
+
+# class Payment(ABC):
+#     @abstractmethod
+#     def pay(self,amount):
+#         pass
+#     @abstractmethod
+#     def pin(self,p):
+#         pass
+
+# class PhonePay(Payment):
+#     def pay(self,amount):
+#         print("amount", amount)
+#     def pin(self,p):
+#         print("Pin",  p)
+
+# phone_pay = PhonePay()
+# phone_pay.pay(5000)
